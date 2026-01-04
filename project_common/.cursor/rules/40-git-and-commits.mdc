@@ -1,0 +1,13 @@
+type: agent_requested
+description: 当需要生成提交信息/分支名/PR 描述时使用本规则（可选注入）
+---
+- 提交信息采用约定式（Conventional Commits）优先：
+  - `feat:` 新功能
+  - `fix:` 修复
+  - `refactor:` 重构（不改行为）
+  - `docs:` 文档
+  - `chore:` 杂项/依赖
+- 提交信息包含“做了什么 + 为什么”，必要时写影响范围与风险。
+- 分支命名建议：`<type>/<scope>-<short-desc>`，例如 `fix/proxy-timeout`.
+- PR 描述包含：背景、变更点、验证方式、回滚方案（如有）。
+

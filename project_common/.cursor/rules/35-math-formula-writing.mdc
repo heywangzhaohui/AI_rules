@@ -1,0 +1,11 @@
+type: auto_attach
+globs: ["**/*.md", "**/*.mdx"]
+description: 数学公式写作规范（KaTeX/Typora/GitHub 兼容）
+---
+- **权威规范**：以同目录下 `Markdown 数学公式统一规范(工程版).md` 为准（仓库内唯一数学风格）。
+- **行内公式**：只允许 `$...$`；禁止 `\(...\)`。
+- **块级公式**：只允许 `$$ ... $$`；禁止 `\[...\]` 与 ```math 围栏代码块。
+- **引擎假设**：按 KaTeX 兼容集写（避免 MathJax-only 指令，如 `\newcommand` / `\def` / `\require{}` / `\DeclareMathOperator`）。
+- **对齐公式**：只用 `\begin{aligned}...\end{aligned}` 放在 `$$` 内（避免 `align`）。
+- **不可表达时**：简化公式或改写为文字/伪代码，保证在 Typora / VS Code Preview / GitHub 一致渲染。
+
